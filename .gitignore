@@ -1,0 +1,30 @@
+# Local environments, credentials and caches
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+*:Zone.Identifier
+tmp/
+*.log
+*.part
+*.zip
+*.root
+data/mceq/
+
+# Keep the small baseline tables tracked, ignore new run products.
+outputs/annual_proton/
+outputs/annual_nuclei/*/
+outputs/honda_2014_primary/*
+workplace/*/figures/
+workplace/*/results/
+workplace/phase2_formal_pipeline/inputs/era5*
+workplace/phase2_formal_pipeline/inputs/honda*
+*.nc
+*.nc4

@@ -1,0 +1,96 @@
+[
+  {
+    "path": "data/raw/ams_proton_daily.csv",
+    "url": "https://www.ams02.space/sites/default/files/publication/202105/table-s1-s2824.csv",
+    "reference": "10.1103/PhysRevLett.127.271102",
+    "bytes": 4777206,
+    "sha256": "e13b7654b5381afb1549816e60b75e31bd02d56c0e0a6d62a3f572364666ce22",
+    "retrieved_utc": "2026-10-12T16:46:47.184730+00:00"
+  },
+  {
+    "path": "data/raw/ams_helium_daily.csv",
+    "url": "https://www.ams02.space/sites/default/files/publication/202201/table-s1-s2824.csv",
+    "reference": "10.1103/PhysRevLett.128.231102",
+    "bytes": 5963701,
+    "sha256": "03e0b497f071d946cfffd2973f5ea478f8b2dae4b1c77d5c8ec53e6b0632e011",
+    "retrieved_utc": "2026-10-12T16:46:47.192567+00:00"
+  },
+  {
+    "path": "data/raw/ams_carbon_time_averaged.csv",
+    "url": "https://www.ams02.space/sites/default/files/publication/202102/table-8.csv",
+    "reference": "AMS 202102; time averaged, NOT 27-day",
+    "bytes": 4627,
+    "sha256": "2e01a0e464ae39f9b8f7dc2f710e3e4c9d17c98cb920c301df04e1e9dad82a84",
+    "retrieved_utc": "2026-10-12T16:46:47.192740+00:00"
+  },
+  {
+    "path": "data/raw/ams_oxygen_time_averaged.csv",
+    "url": "https://www.ams02.space/sites/default/files/publication/202102/table-9.csv",
+    "reference": "AMS 202102; time averaged, NOT 27-day",
+    "bytes": 4563,
+    "sha256": "0e9193eb85ef4d18c508655eaacb9a637895e42e8cec520550874dfccf0febc3",
+    "retrieved_utc": "2026-10-12T16:46:47.192812+00:00"
+  },
+  {
+    "path": "data/raw/ams_helium_bartels.csv",
+    "url": "https://www.ams02.space/sites/default/files/publication/202403/table-S1-S147.csv",
+    "reference": "10.1103/PhysRevLett.134.051001",
+    "bytes": 297738,
+    "sha256": "6be27d8115c47b2102eec21bee7629751677641c8c808727dc3041ee0e2f030f",
+    "retrieved_utc": "2026-10-12T16:46:49.541398+00:00"
+  },
+  {
+    "path": "data/raw/ams_lithium_bartels.csv",
+    "url": "https://www.ams02.space/sites/default/files/publication/202403/table-S148-S294.csv",
+    "reference": "10.1103/PhysRevLett.134.051001",
+    "bytes": 559004,
+    "sha256": "c2e78af4346acfb13206c6f9cada18e2c9e2b8473795453488d3ba50379e84de",
+    "retrieved_utc": "2026-10-12T16:46:51.683664+00:00"
+  },
+  {
+    "path": "data/raw/ams_beryllium_bartels.csv",
+    "url": "https://www.ams02.space/sites/default/files/publication/202403/table-S295-S441.csv",
+    "reference": "10.1103/PhysRevLett.134.051001",
+    "bytes": 559020,
+    "sha256": "28c62dad061f0d39182c2be4d4af371df0b94759a0734706c02305988ccf0e1d",
+    "retrieved_utc": "2026-10-12T16:46:54.713757+00:00"
+  },
+  {
+    "path": "data/raw/ams_boron_bartels.csv",
+    "url": "https://www.ams02.space/sites/default/files/publication/202403/table-S442-S588.csv",
+    "reference": "10.1103/PhysRevLett.134.051001",
+    "bytes": 558988,
+    "sha256": "fc49fe5605bcc27d923c4773dd54c30a0834b94c0a6bb31c1b233e2749446fd7",
+    "retrieved_utc": "2026-10-12T16:46:57.289489+00:00"
+  },
+  {
+    "path": "data/raw/ams_carbon_bartels.csv",
+    "url": "https://www.ams02.space/sites/default/files/publication/202403/table-S589-S735.csv",
+    "reference": "10.1103/PhysRevLett.134.051001",
+    "bytes": 544357,
+    "sha256": "4e511736fe2f8688f042e528e7f97ecce22d721c87b154692cc3516f7ac67a37",
+    "retrieved_utc": "2026-10-12T16:46:59.775562+00:00"
+  },
+  {
+    "path": "data/raw/ams_nitrogen_bartels.csv",
+    "url": "https://www.ams02.space/sites/default/files/publication/202403/table-S736-S882.csv",
+    "reference": "10.1103/PhysRevLett.134.051001",
+    "bytes": 559013,
+    "sha256": "89358efc6ad9dcc01343f7390bb6a37d7b850cc49b5ce51f2f1e02d68be4334c",
+    "retrieved_utc": "2026-10-12T16:47:02.620577+00:00"
+  },
+  {
+    "path": "data/raw/ams_oxygen_bartels.csv",
+    "url": "https://www.ams02.space/sites/default/files/publication/202403/table-S883-S1029.csv",
+    "reference": "10.1103/PhysRevLett.134.051001",
+    "bytes": 545540,
+    "sha256": "0ef5277ae6ede83e32882b1182ad58705c8012490d09931cbe306bd94ebdffaa",
+    "retrieved_utc": "2026-10-12T16:47:05.098525+00:00"
+  },
+  {
+    "path": "references/AMS_nuclei_Bartels_tables.pdf",
+    "url": "https://www.ams02.space/sites/default/files/2025-02/SM-nuclei-BR-tables.pdf",
+    "sha256": "b8fe020b18ba8cb31a584de4bbdc898616ccb4cdf31c4037b1a9d82245e3b007",
+    "retrieved_utc": "2026-10-22T10:37:31.382355+00:00"
+  }
+]

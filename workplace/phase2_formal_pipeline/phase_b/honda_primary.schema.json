@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase B Honda primary adapter, version 1",
+  "type": "object",
+  "required": ["schema_version", "primary_scheme", "representation", "axis", "flux_basis", "area_unit", "source", "version", "join_rigidity_GV", "table"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "primary_scheme": {"const": "honda_group"},
+    "representation": {"enum": ["element_resolved", "five_mass_groups"]},
+    "axis": {"enum": ["rigidity_GV", "total_energy_per_nucleon_GeV", "kinetic_energy_per_nucleon_GeV", "total_energy_per_nucleus_GeV", "kinetic_energy_per_nucleus_GeV"]},
+    "flux_basis": {"enum": ["nuclei", "nucleons"]},
+    "area_unit": {"enum": ["m2", "cm2"]},
+    "source": {"type": "string", "minLength": 1},
+    "version": {"type": "string", "minLength": 1},
+    "join_rigidity_GV": {"const": 100},
+    "table": {"type": "string", "minLength": 1},
+    "upper_end": {"enum": ["error", "last_power_law"], "default": "error"},
+    "representative_nuclei": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["Z", "A", "mass_GeV"],
+        "properties": {
+          "Z": {"type": "integer", "minimum": 1},
+          "A": {"type": "integer", "minimum": 1},
+          "mass_GeV": {"type": "number", "exclusiveMinimum": 0}
+        }
+      }
+    }
+  }
+}

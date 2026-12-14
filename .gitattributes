@@ -1,0 +1,7 @@
+# Preserve the exact input and script bytes used for scientific checksums.
+* -text
+*.sh text eol=lf
+*.pdf binary
+*.png binary
+*.npz binary
+*.h5 binary
